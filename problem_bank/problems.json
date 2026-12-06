@@ -1,0 +1,576 @@
+[
+  {
+    "id": "two-sum",
+    "title": "Two Sum",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "difficulty": "Easy",
+    "statement": "Given an integer array nums and an integer target, return the indices of two distinct elements whose values add up to target. Exactly one answer exists. Return the indices in any order.",
+    "examples": [
+      {
+        "input": [[2, 7, 11, 15], 9],
+        "output": [0, 1]
+      },
+      {
+        "input": [[3, 2, 4], 6],
+        "output": [1, 2]
+      },
+      {
+        "input": [[3, 3], 6],
+        "output": [0, 1]
+      }
+    ]
+  },
+  {
+    "id": "valid-parentheses",
+    "title": "Valid Parentheses",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "difficulty": "Easy",
+    "statement": "Given a string containing only the characters ()[]{} determine whether the brackets are valid. Every opening bracket must be closed by the same type and in the correct order.",
+    "examples": [
+      {
+        "input": ["()"],
+        "output": true
+      },
+      {
+        "input": ["()[]{}"],
+        "output": true
+      },
+      {
+        "input": ["(]"],
+        "output": false
+      }
+    ]
+  },
+  {
+    "id": "best-time-to-buy-sell-stock",
+    "title": "Best Time to Buy and Sell Stock",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "difficulty": "Easy",
+    "statement": "Given prices where prices[i] is the price of a stock on day i, choose one day to buy and a later day to sell. Return the maximum profit. If no profit is possible, return 0.",
+    "examples": [
+      {
+        "input": [[7, 1, 5, 3, 6, 4]],
+        "output": 5
+      },
+      {
+        "input": [[7, 6, 4, 3, 1]],
+        "output": 0
+      }
+    ]
+  },
+  {
+    "id": "contains-duplicate",
+    "title": "Contains Duplicate",
+    "url": "https://leetcode.com/problems/contains-duplicate/",
+    "difficulty": "Easy",
+    "statement": "Given an integer array nums, return true if any value appears at least twice, otherwise return false.",
+    "examples": [
+      {
+        "input": [[1, 2, 3, 1]],
+        "output": true
+      },
+      {
+        "input": [[1, 2, 3, 4]],
+        "output": false
+      }
+    ]
+  },
+  {
+    "id": "valid-anagram",
+    "title": "Valid Anagram",
+    "url": "https://leetcode.com/problems/valid-anagram/",
+    "difficulty": "Easy",
+    "statement": "Given two strings s and t, return true if t is an anagram of s, otherwise false. The strings contain lowercase English letters.",
+    "examples": [
+      {
+        "input": ["anagram", "nagaram"],
+        "output": true
+      },
+      {
+        "input": ["rat", "car"],
+        "output": false
+      }
+    ]
+  },
+  {
+    "id": "maximum-subarray",
+    "title": "Maximum Subarray",
+    "url": "https://leetcode.com/problems/maximum-subarray/",
+    "difficulty": "Medium",
+    "statement": "Given an integer array nums, find the contiguous subarray with the largest sum and return that sum. The array contains at least one integer.",
+    "examples": [
+      {
+        "input": [[-2, 1, -3, 4, -1, 2, 1, -5, 4]],
+        "output": 6
+      },
+      {
+        "input": [[1]],
+        "output": 1
+      },
+      {
+        "input": [[5, 4, -1, 7, 8]],
+        "output": 23
+      }
+    ]
+  },
+  {
+    "id": "binary-search",
+    "title": "Binary Search",
+    "url": "https://leetcode.com/problems/binary-search/",
+    "difficulty": "Easy",
+    "statement": "Given a sorted array of distinct integers nums and an integer target, return the index of target. If target is not present, return -1.",
+    "examples": [
+      {
+        "input": [[-1, 0, 3, 5, 9, 12], 9],
+        "output": 4
+      },
+      {
+        "input": [[-1, 0, 3, 5, 9, 12], 2],
+        "output": -1
+      }
+    ]
+  },
+  {
+    "id": "move-zeroes",
+    "title": "Move Zeroes",
+    "url": "https://leetcode.com/problems/move-zeroes/",
+    "difficulty": "Easy",
+    "statement": "Given an integer array nums, move all zeroes to the end while keeping the relative order of non-zero elements. Modify the list in-place and return the resulting list.",
+    "examples": [
+      {
+        "input": [[0, 1, 0, 3, 12]],
+        "output": [1, 3, 12, 0, 0]
+      },
+      {
+        "input": [[0]],
+        "output": [0]
+      }
+    ]
+  },
+  {
+    "id": "climbing-stairs",
+    "title": "Climbing Stairs",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "difficulty": "Easy",
+    "statement": "You are climbing a staircase with n steps. Each time you can climb 1 or 2 steps. Return the number of distinct ways to reach the top.",
+    "examples": [
+      {
+        "input": [2],
+        "output": 2
+      },
+      {
+        "input": [3],
+        "output": 3
+      },
+      {
+        "input": [5],
+        "output": 8
+      }
+    ]
+  },
+  {
+    "id": "merge-sorted-array",
+    "title": "Merge Sorted Array",
+    "url": "https://leetcode.com/problems/merge-sorted-array/",
+    "difficulty": "Easy",
+    "statement": "You are given two non-decreasing integer arrays nums1 and nums2, and two integers m and n representing the number of initialized elements in nums1 and nums2. nums1 has length m + n with trailing zeroes as placeholders. Merge nums2 into nums1 in-place in non-decreasing order and return nums1.",
+    "examples": [
+      {
+        "input": [[1, 2, 3, 0, 0, 0], 3, [2, 5, 6], 3],
+        "output": [1, 2, 2, 3, 5, 6]
+      },
+      {
+        "input": [[1], 1, [], 0],
+        "output": [1]
+      },
+      {
+        "input": [[0], 0, [1], 1],
+        "output": [1]
+      }
+    ]
+  },
+  {
+    "id": "majority-element",
+    "title": "Majority Element",
+    "url": "https://leetcode.com/problems/majority-element/",
+    "difficulty": "Easy",
+    "statement": "Given an array nums of size n, return the majority element. The majority element is the element that appears more than floor(n / 2) times and is guaranteed to exist.",
+    "examples": [
+      {
+        "input": [[3, 2, 3]],
+        "output": 3
+      },
+      {
+        "input": [[2, 2, 1, 1, 1, 2, 2]],
+        "output": 2
+      }
+    ]
+  },
+  {
+    "id": "valid-palindrome",
+    "title": "Valid Palindrome",
+    "url": "https://leetcode.com/problems/valid-palindrome/",
+    "difficulty": "Easy",
+    "statement": "Given a string s, convert all uppercase letters into lowercase letters and remove all non-alphanumeric characters. Return true if the resulting string reads the same forward and backward, otherwise return false.",
+    "examples": [
+      {
+        "input": ["A man, a plan, a canal: Panama"],
+        "output": true
+      },
+      {
+        "input": ["race a car"],
+        "output": false
+      },
+      {
+        "input": [" "],
+        "output": true
+      }
+    ]
+  },
+  {
+    "id": "single-number",
+    "title": "Single Number",
+    "url": "https://leetcode.com/problems/single-number/",
+    "difficulty": "Easy",
+    "statement": "Given a non-empty array of integers nums where every element appears twice except for one, find and return that single one.",
+    "examples": [
+      {
+        "input": [[2, 2, 1]],
+        "output": 1
+      },
+      {
+        "input": [[4, 1, 2, 1, 2]],
+        "output": 4
+      },
+      {
+        "input": [[1]],
+        "output": 1
+      }
+    ]
+  },
+  {
+    "id": "missing-number",
+    "title": "Missing Number",
+    "url": "https://leetcode.com/problems/missing-number/",
+    "difficulty": "Easy",
+    "statement": "Given an array nums containing n distinct numbers in the range [0, n], return the only number in the range that is missing from the array.",
+    "examples": [
+      {
+        "input": [[3, 0, 1]],
+        "output": 2
+      },
+      {
+        "input": [[0, 1]],
+        "output": 2
+      },
+      {
+        "input": [[9, 6, 4, 2, 3, 5, 7, 0, 1]],
+        "output": 8
+      }
+    ]
+  },
+  {
+    "id": "plus-one",
+    "title": "Plus One",
+    "url": "https://leetcode.com/problems/plus-one/",
+    "difficulty": "Easy",
+    "statement": "You are given a large integer represented as an integer array digits, where each digits[i] is the ith digit from most significant to least significant. Increment the large integer by one and return the resulting array of digits.",
+    "examples": [
+      {
+        "input": [[1, 2, 3]],
+        "output": [1, 2, 4]
+      },
+      {
+        "input": [[4, 3, 2, 1]],
+        "output": [4, 3, 2, 2]
+      },
+      {
+        "input": [[9]],
+        "output": [1, 0]
+      }
+    ]
+  },
+  {
+    "id": "remove-duplicates-from-sorted-array",
+    "title": "Remove Duplicates from Sorted Array",
+    "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+    "difficulty": "Easy",
+    "statement": "Given an integer array nums sorted in non-decreasing order, remove the duplicates in-place such that each unique element appears only once in the first k slots of nums, and return k.",
+    "examples": [
+      {
+        "input": [[1, 1, 2]],
+        "output": 2
+      },
+      {
+        "input": [[0, 0, 1, 1, 1, 2, 2, 3, 3, 4]],
+        "output": 5
+      }
+    ]
+  },
+  {
+    "id": "longest-common-prefix",
+    "title": "Longest Common Prefix",
+    "url": "https://leetcode.com/problems/longest-common-prefix/",
+    "difficulty": "Easy",
+    "statement": "Write a function to find the longest common prefix string amongst an array of strings strs. If there is no common prefix, return an empty string.",
+    "examples": [
+      {
+        "input": [["flower", "flow", "flight"]],
+        "output": "fl"
+      },
+      {
+        "input": [["dog", "racecar", "car"]],
+        "output": ""
+      }
+    ]
+  },
+  {
+    "id": "roman-to-integer",
+    "title": "Roman to Integer",
+    "url": "https://leetcode.com/problems/roman-to-integer/",
+    "difficulty": "Easy",
+    "statement": "Given a valid Roman numeral string s (using symbols I, V, X, L, C, D, M), convert it to an integer and return the value.",
+    "examples": [
+      {
+        "input": ["III"],
+        "output": 3
+      },
+      {
+        "input": ["LVIII"],
+        "output": 58
+      },
+      {
+        "input": ["MCMXCIV"],
+        "output": 1994
+      }
+    ]
+  },
+  {
+    "id": "fizz-buzz",
+    "title": "Fizz Buzz",
+    "url": "https://leetcode.com/problems/fizz-buzz/",
+    "difficulty": "Easy",
+    "statement": "Given an integer n, return a 1-indexed string list answer where answer[i-1] is 'FizzBuzz' if i is divisible by 3 and 5, 'Fizz' if divisible by 3, 'Buzz' if divisible by 5, or str(i) otherwise.",
+    "examples": [
+      {
+        "input": [3],
+        "output": ["1", "2", "Fizz"]
+      },
+      {
+        "input": [5],
+        "output": ["1", "2", "Fizz", "4", "Buzz"]
+      },
+      {
+        "input": [15],
+        "output": ["1", "2", "Fizz", "4", "Buzz", "Fizz", "7", "8", "Fizz", "Buzz", "11", "Fizz", "13", "14", "FizzBuzz"]
+      }
+    ]
+  },
+  {
+    "id": "search-insert-position",
+    "title": "Search Insert Position",
+    "url": "https://leetcode.com/problems/search-insert-position/",
+    "difficulty": "Easy",
+    "statement": "Given a sorted array of distinct integers nums and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.",
+    "examples": [
+      {
+        "input": [[1, 3, 5, 6], 5],
+        "output": 2
+      },
+      {
+        "input": [[1, 3, 5, 6], 2],
+        "output": 1
+      },
+      {
+        "input": [[1, 3, 5, 6], 7],
+        "output": 4
+      }
+    ]
+  },
+  {
+    "id": "product-of-array-except-self",
+    "title": "Product of Array Except Self",
+    "url": "https://leetcode.com/problems/product-of-array-except-self/",
+    "difficulty": "Medium",
+    "statement": "Given an integer array nums, return an array answer such that answer[i] is equal to the product of all the elements of nums except nums[i]. Solve it without using the division operator.",
+    "examples": [
+      {
+        "input": [[1, 2, 3, 4]],
+        "output": [24, 12, 8, 6]
+      },
+      {
+        "input": [[-1, 1, 0, -3, 3]],
+        "output": [0, 0, 9, 0, 0]
+      }
+    ]
+  },
+  {
+    "id": "longest-substring-without-repeating-characters",
+    "title": "Longest Substring Without Repeating Characters",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "difficulty": "Medium",
+    "statement": "Given a string s, find the length of the longest substring without duplicate characters.",
+    "examples": [
+      {
+        "input": ["abcabcbb"],
+        "output": 3
+      },
+      {
+        "input": ["bbbbb"],
+        "output": 1
+      },
+      {
+        "input": ["pwwkew"],
+        "output": 3
+      }
+    ]
+  },
+  {
+    "id": "container-with-most-water",
+    "title": "Container With Most Water",
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "difficulty": "Medium",
+    "statement": "You are given an integer array height of length n representing vertical lines at positions 0 to n-1. Find two lines that together with the x-axis form a container holding the most water, and return the maximum amount of water.",
+    "examples": [
+      {
+        "input": [[1, 8, 6, 2, 5, 4, 8, 3, 7]],
+        "output": 49
+      },
+      {
+        "input": [[1, 1]],
+        "output": 1
+      }
+    ]
+  },
+  {
+    "id": "two-sum-ii-input-array-is-sorted",
+    "title": "Two Sum II - Input Array Is Sorted",
+    "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+    "difficulty": "Medium",
+    "statement": "Given a 1-indexed array of integers numbers sorted in non-decreasing order, find two numbers such that they add up to target and return their 1-indexed positions [index1, index2].",
+    "examples": [
+      {
+        "input": [[2, 7, 11, 15], 9],
+        "output": [1, 2]
+      },
+      {
+        "input": [[2, 3, 4], 6],
+        "output": [1, 3]
+      },
+      {
+        "input": [[-1, 0], -1],
+        "output": [1, 2]
+      }
+    ]
+  },
+  {
+    "id": "house-robber",
+    "title": "House Robber",
+    "url": "https://leetcode.com/problems/house-robber/",
+    "difficulty": "Medium",
+    "statement": "Given an integer array nums representing the amount of money in each house along a street, return the maximum amount of money you can rob without robbing two adjacent houses.",
+    "examples": [
+      {
+        "input": [[1, 2, 3, 1]],
+        "output": 4
+      },
+      {
+        "input": [[2, 7, 9, 3, 1]],
+        "output": 12
+      }
+    ]
+  },
+  {
+    "id": "coin-change",
+    "title": "Coin Change",
+    "url": "https://leetcode.com/problems/coin-change/",
+    "difficulty": "Medium",
+    "statement": "You are given an integer array coins representing coin denominations and an integer amount representing a total amount of money. Return the fewest number of coins needed to make up that amount, or -1 if it cannot be made.",
+    "examples": [
+      {
+        "input": [[1, 2, 5], 11],
+        "output": 3
+      },
+      {
+        "input": [[2], 3],
+        "output": -1
+      },
+      {
+        "input": [[1], 0],
+        "output": 0
+      }
+    ]
+  },
+  {
+    "id": "jump-game",
+    "title": "Jump Game",
+    "url": "https://leetcode.com/problems/jump-game/",
+    "difficulty": "Medium",
+    "statement": "You are given an integer array nums where each element represents your maximum jump length from that position. Return true if you can reach the last index from index 0, or false otherwise.",
+    "examples": [
+      {
+        "input": [[2, 3, 1, 1, 4]],
+        "output": true
+      },
+      {
+        "input": [[3, 2, 1, 0, 4]],
+        "output": false
+      }
+    ]
+  },
+  {
+    "id": "merge-intervals",
+    "title": "Merge Intervals",
+    "url": "https://leetcode.com/problems/merge-intervals/",
+    "difficulty": "Medium",
+    "statement": "Given an array of intervals where intervals[i] = [start_i, end_i], merge all overlapping intervals and return an array of the non-overlapping intervals that cover all the intervals in the input.",
+    "examples": [
+      {
+        "input": [[[1, 3], [2, 6], [8, 10], [15, 18]]],
+        "output": [[1, 6], [8, 10], [15, 18]]
+      },
+      {
+        "input": [[[1, 4], [4, 5]]],
+        "output": [[1, 5]]
+      }
+    ]
+  },
+  {
+    "id": "rotate-array",
+    "title": "Rotate Array",
+    "url": "https://leetcode.com/problems/rotate-array/",
+    "difficulty": "Medium",
+    "statement": "Given an integer array nums, rotate the array to the right by k steps in-place, where k is non-negative, and return the rotated list.",
+    "examples": [
+      {
+        "input": [[1, 2, 3, 4, 5, 6, 7], 3],
+        "output": [5, 6, 7, 1, 2, 3, 4]
+      },
+      {
+        "input": [[-1, -100, 3, 99], 2],
+        "output": [3, 99, -1, -100]
+      }
+    ]
+  },
+  {
+    "id": "find-minimum-in-rotated-sorted-array",
+    "title": "Find Minimum in Rotated Sorted Array",
+    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "difficulty": "Medium",
+    "statement": "Given a sorted rotated array nums of unique elements, return the minimum element of this array.",
+    "examples": [
+      {
+        "input": [[3, 4, 5, 1, 2]],
+        "output": 1
+      },
+      {
+        "input": [[4, 5, 6, 7, 0, 1, 2]],
+        "output": 0
+      },
+      {
+        "input": [[11, 13, 15, 17]],
+        "output": 11
+      }
+    ]
+  }
+]
