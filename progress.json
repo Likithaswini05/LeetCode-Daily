@@ -1,5 +1,21 @@
 {
-  "next_index": 0,
-  "solved_ids": [],
-  "days": []
+  "next_index": 3,
+  "total_solved": 3,
+  "last_run_date": "2026-12-06",
+  "solved_ids": [
+    "two-sum",
+    "valid-parentheses",
+    "best-time-to-buy-sell-stock"
+  ],
+  "days": [
+    {
+      "date": "2026-12-06",
+      "problems": [
+        "two-sum",
+        "valid-parentheses",
+        "best-time-to-buy-sell-stock"
+      ],
+      "tests_passed": 16
+    }
+  ]
 }

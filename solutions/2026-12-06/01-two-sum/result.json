@@ -1,0 +1,122 @@
+{
+  "problem_id": "two-sum",
+  "title": "Two Sum",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "difficulty": "Easy",
+  "algorithm": "Hash Map (One-Pass)",
+  "time_complexity": "O(n) because we examine each element once and dictionary look\u2011ups are O(1) on average.",
+  "space_complexity": "O(n) for the dictionary storing up to n elements.",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "01-two-sum",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          2,
+          7,
+          11,
+          15
+        ],
+        9
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          3,
+          2,
+          4
+        ],
+        6
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        [
+          3,
+          3
+        ],
+        6
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        9
+      ],
+      "expected": [
+        3,
+        4
+      ],
+      "actual": [
+        3,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          -3,
+          4,
+          3,
+          90
+        ],
+        0
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "actual": [
+        0,
+        2
+      ],
+      "passed": true
+    }
+  ]
+}

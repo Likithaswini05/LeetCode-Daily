@@ -1,0 +1,74 @@
+{
+  "problem_id": "valid-parentheses",
+  "title": "Valid Parentheses",
+  "url": "https://leetcode.com/problems/valid-parentheses/",
+  "difficulty": "Easy",
+  "algorithm": "Stack (One-Pass)",
+  "time_complexity": "O(n) because each character is processed once",
+  "space_complexity": "O(n) in the worst case when all characters are opening brackets",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "02-valid-parentheses",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        "()"
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        "()[]{}"
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        "(]"
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        ""
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        "("
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        "([{}])"
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ]
+}
