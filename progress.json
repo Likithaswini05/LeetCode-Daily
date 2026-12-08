@@ -1,11 +1,14 @@
 {
-  "next_index": 3,
-  "total_solved": 3,
-  "last_run_date": "2026-12-06",
+  "next_index": 6,
+  "total_solved": 6,
+  "last_run_date": "2026-12-08",
   "solved_ids": [
     "two-sum",
     "valid-parentheses",
-    "best-time-to-buy-sell-stock"
+    "best-time-to-buy-sell-stock",
+    "contains-duplicate",
+    "valid-anagram",
+    "maximum-subarray"
   ],
   "days": [
     {
@@ -16,6 +19,15 @@
         "best-time-to-buy-sell-stock"
       ],
       "tests_passed": 16
+    },
+    {
+      "date": "2026-12-08",
+      "problems": [
+        "contains-duplicate",
+        "valid-anagram",
+        "maximum-subarray"
+      ],
+      "tests_passed": 14
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "problem_id": "valid-anagram",
+  "title": "Valid Anagram",
+  "url": "https://leetcode.com/problems/valid-anagram/",
+  "difficulty": "Easy",
+  "algorithm": "Array Counting (26 letters)",
+  "time_complexity": "O(n) where n is length of the strings because we scan each string once.",
+  "space_complexity": "O(1) because the count array has fixed size 26 regardless of input size.",
+  "attempts": 1,
+  "tests_passed": 4,
+  "folder": "02-valid-anagram",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        "anagram",
+        "nagaram"
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        "rat",
+        "car"
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        "",
+        ""
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        "a",
+        ""
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    }
+  ]
+}

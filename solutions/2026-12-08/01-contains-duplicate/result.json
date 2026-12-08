@@ -1,0 +1,81 @@
+{
+  "problem_id": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "url": "https://leetcode.com/problems/contains-duplicate/",
+  "difficulty": "Easy",
+  "algorithm": "Hash Set (One-Pass)",
+  "time_complexity": "O(n) because we examine each element once, and set operations are O(1) on average",
+  "space_complexity": "O(n) extra space for the set in the worst case when all elements are unique",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "01-contains-duplicate",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          2,
+          3,
+          1
+        ]
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        []
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          42
+        ]
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          -1,
+          -2,
+          -3,
+          -1
+        ]
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ]
+}
