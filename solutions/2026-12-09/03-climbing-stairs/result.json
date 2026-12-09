@@ -1,0 +1,64 @@
+{
+  "problem_id": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "difficulty": "Easy",
+  "algorithm": "Iterative Dynamic Programming (Fibonacci)",
+  "time_complexity": "O(n) because we iterate once from 2 to n.",
+  "space_complexity": "O(1) only two integer variables are used regardless of n.",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "03-climbing-stairs",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        2
+      ],
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        3
+      ],
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        5
+      ],
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        0
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        1
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    }
+  ]
+}

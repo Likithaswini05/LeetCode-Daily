@@ -1,14 +1,17 @@
 {
-  "next_index": 6,
-  "total_solved": 6,
-  "last_run_date": "2026-12-08",
+  "next_index": 9,
+  "total_solved": 9,
+  "last_run_date": "2026-12-09",
   "solved_ids": [
     "two-sum",
     "valid-parentheses",
     "best-time-to-buy-sell-stock",
     "contains-duplicate",
     "valid-anagram",
-    "maximum-subarray"
+    "maximum-subarray",
+    "binary-search",
+    "move-zeroes",
+    "climbing-stairs"
   ],
   "days": [
     {
@@ -28,6 +31,15 @@
         "maximum-subarray"
       ],
       "tests_passed": 14
+    },
+    {
+      "date": "2026-12-09",
+      "problems": [
+        "binary-search",
+        "move-zeroes",
+        "climbing-stairs"
+      ],
+      "tests_passed": 15
     }
   ]
 }

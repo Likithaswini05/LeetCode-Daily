@@ -1,0 +1,87 @@
+{
+  "problem_id": "binary-search",
+  "title": "Binary Search",
+  "url": "https://leetcode.com/problems/binary-search/",
+  "difficulty": "Easy",
+  "algorithm": "Binary Search",
+  "time_complexity": "O(log n) because the search interval is halved each iteration.",
+  "space_complexity": "O(1) only a few integer variables are used regardless of input size.",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "01-binary-search",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          -1,
+          0,
+          3,
+          5,
+          9,
+          12
+        ],
+        9
+      ],
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          -1,
+          0,
+          3,
+          5,
+          9,
+          12
+        ],
+        2
+      ],
+      "expected": -1,
+      "actual": -1,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        [],
+        5
+      ],
+      "expected": -1,
+      "actual": -1,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          10
+        ],
+        10
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          10
+        ],
+        -5
+      ],
+      "expected": -1,
+      "actual": -1,
+      "passed": true
+    }
+  ]
+}
