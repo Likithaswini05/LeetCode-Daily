@@ -1,7 +1,7 @@
 {
-  "next_index": 9,
-  "total_solved": 9,
-  "last_run_date": "2026-12-09",
+  "next_index": 12,
+  "total_solved": 12,
+  "last_run_date": "2026-12-10",
   "solved_ids": [
     "two-sum",
     "valid-parentheses",
@@ -11,7 +11,10 @@
     "maximum-subarray",
     "binary-search",
     "move-zeroes",
-    "climbing-stairs"
+    "climbing-stairs",
+    "merge-sorted-array",
+    "majority-element",
+    "valid-palindrome"
   ],
   "days": [
     {
@@ -40,6 +43,15 @@
         "climbing-stairs"
       ],
       "tests_passed": 15
+    },
+    {
+      "date": "2026-12-10",
+      "problems": [
+        "merge-sorted-array",
+        "majority-element",
+        "valid-palindrome"
+      ],
+      "tests_passed": 16
     }
   ]
 }

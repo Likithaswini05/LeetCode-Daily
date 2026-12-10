@@ -1,0 +1,140 @@
+{
+  "problem_id": "merge-sorted-array",
+  "title": "Merge Sorted Array",
+  "url": "https://leetcode.com/problems/merge-sorted-array/",
+  "difficulty": "Easy",
+  "algorithm": "Two Pointers",
+  "time_complexity": "O(m+n) because each element of both arrays is processed at most once.",
+  "space_complexity": "O(1) extra space; the merge is performed inside nums1.",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "01-merge-sorted-array",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          2,
+          3,
+          0,
+          0,
+          0
+        ],
+        3,
+        [
+          2,
+          5,
+          6
+        ],
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        2,
+        3,
+        5,
+        6
+      ],
+      "actual": [
+        1,
+        2,
+        2,
+        3,
+        5,
+        6
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          1
+        ],
+        1,
+        [],
+        0
+      ],
+      "expected": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        [
+          0
+        ],
+        0,
+        [
+          1
+        ],
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [],
+        0,
+        [],
+        0
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          -3,
+          -2,
+          0,
+          0,
+          0
+        ],
+        2,
+        [
+          -5,
+          -1,
+          2
+        ],
+        3
+      ],
+      "expected": [
+        -5,
+        -3,
+        -2,
+        -1,
+        2
+      ],
+      "actual": [
+        -5,
+        -3,
+        -2,
+        -1,
+        2
+      ],
+      "passed": true
+    }
+  ]
+}

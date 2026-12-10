@@ -1,0 +1,74 @@
+{
+  "problem_id": "valid-palindrome",
+  "title": "Valid Palindrome",
+  "url": "https://leetcode.com/problems/valid-palindrome/",
+  "difficulty": "Easy",
+  "algorithm": "Two Pointers",
+  "time_complexity": "O(n) because we scan the string once to filter and then at most n/2 comparisons with the two pointers.",
+  "space_complexity": "O(n) extra space for the filtered list of alphanumeric characters.",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "03-valid-palindrome",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        "A man, a plan, a canal: Panama"
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        "race a car"
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        " "
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        ""
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        "!!!"
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        "No lemon, no melon"
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ]
+}

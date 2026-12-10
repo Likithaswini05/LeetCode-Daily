@@ -1,0 +1,87 @@
+{
+  "problem_id": "majority-element",
+  "title": "Majority Element",
+  "url": "https://leetcode.com/problems/majority-element/",
+  "difficulty": "Easy",
+  "algorithm": "Boyer-Moore Voting Algorithm",
+  "time_complexity": "O(n) because we scan the list once.",
+  "space_complexity": "O(1) only a few integer variables are used.",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "02-majority-element",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1
+        ]
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          -1,
+          -1,
+          2
+        ]
+      ],
+      "expected": -1,
+      "actual": -1,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    }
+  ]
+}
