@@ -1,0 +1,141 @@
+{
+  "problem_id": "plus-one",
+  "title": "Plus One",
+  "url": "https://leetcode.com/problems/plus-one/",
+  "difficulty": "Easy",
+  "algorithm": "Simple Carry Propagation",
+  "time_complexity": "O(n) because we may need to visit each digit once, where n is the length of the list",
+  "space_complexity": "O(1) extra space; we only use a few integer variables and modify the list in place",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "03-plus-one",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        1,
+        2,
+        4
+      ],
+      "actual": [
+        1,
+        2,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "actual": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        [
+          9
+        ]
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          9,
+          9,
+          9
+        ]
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          0
+        ]
+      ],
+      "expected": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1,
+          9,
+          9
+        ]
+      ],
+      "expected": [
+        2,
+        0,
+        0
+      ],
+      "actual": [
+        2,
+        0,
+        0
+      ],
+      "passed": true
+    }
+  ]
+}

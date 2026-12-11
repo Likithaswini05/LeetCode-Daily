@@ -1,0 +1,95 @@
+{
+  "problem_id": "missing-number",
+  "title": "Missing Number",
+  "url": "https://leetcode.com/problems/missing-number/",
+  "difficulty": "Easy",
+  "algorithm": "Arithmetic Sum",
+  "time_complexity": "O(n) because we iterate once to compute the sum.",
+  "space_complexity": "O(1) extra space, only a few integer variables are used.",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "02-missing-number",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        [
+          9,
+          6,
+          4,
+          2,
+          3,
+          5,
+          7,
+          0,
+          1
+        ]
+      ],
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        []
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          0
+        ]
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1
+        ]
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    }
+  ]
+}

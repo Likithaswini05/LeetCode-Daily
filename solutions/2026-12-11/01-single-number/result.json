@@ -1,0 +1,84 @@
+{
+  "problem_id": "single-number",
+  "title": "Single Number",
+  "url": "https://leetcode.com/problems/single-number/",
+  "difficulty": "Easy",
+  "algorithm": "Bitwise XOR",
+  "time_complexity": "O(n) because we scan the list once.",
+  "space_complexity": "O(1) only a few integer variables are used.",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "01-single-number",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          4,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        [
+          1
+        ]
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          -1,
+          -1,
+          -2
+        ]
+      ],
+      "expected": -2,
+      "actual": -2,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          0,
+          0,
+          2147483647
+        ]
+      ],
+      "expected": 2147483647,
+      "actual": 2147483647,
+      "passed": true
+    }
+  ]
+}
