@@ -1,7 +1,7 @@
 {
-  "next_index": 15,
-  "total_solved": 15,
-  "last_run_date": "2026-12-11",
+  "next_index": 18,
+  "total_solved": 18,
+  "last_run_date": "2026-12-12",
   "solved_ids": [
     "two-sum",
     "valid-parentheses",
@@ -17,7 +17,10 @@
     "valid-palindrome",
     "single-number",
     "missing-number",
-    "plus-one"
+    "plus-one",
+    "remove-duplicates-from-sorted-array",
+    "longest-common-prefix",
+    "roman-to-integer"
   ],
   "days": [
     {
@@ -64,6 +67,15 @@
         "plus-one"
       ],
       "tests_passed": 17
+    },
+    {
+      "date": "2026-12-12",
+      "problems": [
+        "remove-duplicates-from-sorted-array",
+        "longest-common-prefix",
+        "roman-to-integer"
+      ],
+      "tests_passed": 16
     }
   ]
 }

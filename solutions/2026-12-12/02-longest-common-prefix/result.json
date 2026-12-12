@@ -1,0 +1,78 @@
+{
+  "problem_id": "longest-common-prefix",
+  "title": "Longest Common Prefix",
+  "url": "https://leetcode.com/problems/longest-common-prefix/",
+  "difficulty": "Easy",
+  "algorithm": "Horizontal Scanning",
+  "time_complexity": "O(N*M) where N is number of strings and M is length of the shortest string, because each character of the shortest string may be compared at most once per other string.",
+  "space_complexity": "O(1) extra space, only a few variables are used regardless of input size.",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "02-longest-common-prefix",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          "flower",
+          "flow",
+          "flight"
+        ]
+      ],
+      "expected": "fl",
+      "actual": "fl",
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          "dog",
+          "racecar",
+          "car"
+        ]
+      ],
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        []
+      ],
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          "single"
+        ]
+      ],
+      "expected": "single",
+      "actual": "single",
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          "interview",
+          "intermediate",
+          "internal"
+        ]
+      ],
+      "expected": "inter",
+      "actual": "inter",
+      "passed": true
+    }
+  ]
+}

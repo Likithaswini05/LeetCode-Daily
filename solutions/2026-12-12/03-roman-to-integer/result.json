@@ -1,0 +1,74 @@
+{
+  "problem_id": "roman-to-integer",
+  "title": "Roman to Integer",
+  "url": "https://leetcode.com/problems/roman-to-integer/",
+  "difficulty": "Easy",
+  "algorithm": "Hash Map (One-Pass)",
+  "time_complexity": "O(n) because we look at each character at most once",
+  "space_complexity": "O(1) only a few integer variables and a constant\u2011size dictionary",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "03-roman-to-integer",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        "III"
+      ],
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        "LVIII"
+      ],
+      "expected": 58,
+      "actual": 58,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        "MCMXCIV"
+      ],
+      "expected": 1994,
+      "actual": 1994,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        ""
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        "IV"
+      ],
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        "MMMCMXCIX"
+      ],
+      "expected": 3999,
+      "actual": 3999,
+      "passed": true
+    }
+  ]
+}
