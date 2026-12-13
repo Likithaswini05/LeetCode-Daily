@@ -1,0 +1,116 @@
+{
+  "problem_id": "fizz-buzz",
+  "title": "Fizz Buzz",
+  "url": "https://leetcode.com/problems/fizz-buzz/",
+  "difficulty": "Easy",
+  "algorithm": "Simple Iteration",
+  "time_complexity": "O(n) because we examine each integer once.",
+  "space_complexity": "O(n) for the output list (no extra auxiliary structures).",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "01-fizz-buzz",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        3
+      ],
+      "expected": [
+        "1",
+        "2",
+        "Fizz"
+      ],
+      "actual": [
+        "1",
+        "2",
+        "Fizz"
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        5
+      ],
+      "expected": [
+        "1",
+        "2",
+        "Fizz",
+        "4",
+        "Buzz"
+      ],
+      "actual": [
+        "1",
+        "2",
+        "Fizz",
+        "4",
+        "Buzz"
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        15
+      ],
+      "expected": [
+        "1",
+        "2",
+        "Fizz",
+        "4",
+        "Buzz",
+        "Fizz",
+        "7",
+        "8",
+        "Fizz",
+        "Buzz",
+        "11",
+        "Fizz",
+        "13",
+        "14",
+        "FizzBuzz"
+      ],
+      "actual": [
+        "1",
+        "2",
+        "Fizz",
+        "4",
+        "Buzz",
+        "Fizz",
+        "7",
+        "8",
+        "Fizz",
+        "Buzz",
+        "11",
+        "Fizz",
+        "13",
+        "14",
+        "FizzBuzz"
+      ],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        0
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        -2
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true
+    }
+  ]
+}
