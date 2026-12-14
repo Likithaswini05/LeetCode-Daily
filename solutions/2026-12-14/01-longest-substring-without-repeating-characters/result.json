@@ -1,0 +1,74 @@
+{
+  "problem_id": "longest-substring-without-repeating-characters",
+  "title": "Longest Substring Without Repeating Characters",
+  "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+  "difficulty": "Medium",
+  "algorithm": "Sliding Window with Hash Map",
+  "time_complexity": "O(n) because each character is processed at most twice (once by right pointer, once by left pointer).",
+  "space_complexity": "O(min(n, m)) where m is size of character set, because we store at most one index per distinct character.",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "01-longest-substring-without-repeating-characters",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        "abcabcbb"
+      ],
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        "bbbbb"
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        "pwwkew"
+      ],
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        ""
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        "a"
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        "dvdf"
+      ],
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    }
+  ]
+}

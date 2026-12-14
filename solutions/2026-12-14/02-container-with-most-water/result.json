@@ -1,0 +1,83 @@
+{
+  "problem_id": "container-with-most-water",
+  "title": "Container With Most Water",
+  "url": "https://leetcode.com/problems/container-with-most-water/",
+  "difficulty": "Medium",
+  "algorithm": "Two Pointers",
+  "time_complexity": "O(n) because each pointer moves at most n steps",
+  "space_complexity": "O(1) only a few integer variables are used",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "02-container-with-most-water",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          8,
+          6,
+          2,
+          5,
+          4,
+          8,
+          3,
+          7
+        ]
+      ],
+      "expected": 49,
+      "actual": 49,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        []
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          5
+        ]
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    }
+  ]
+}

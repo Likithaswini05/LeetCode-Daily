@@ -1,7 +1,7 @@
 {
-  "next_index": 21,
-  "total_solved": 21,
-  "last_run_date": "2026-12-13",
+  "next_index": 24,
+  "total_solved": 24,
+  "last_run_date": "2026-12-14",
   "solved_ids": [
     "two-sum",
     "valid-parentheses",
@@ -23,7 +23,10 @@
     "roman-to-integer",
     "fizz-buzz",
     "search-insert-position",
-    "product-of-array-except-self"
+    "product-of-array-except-self",
+    "longest-substring-without-repeating-characters",
+    "container-with-most-water",
+    "two-sum-ii-input-array-is-sorted"
   ],
   "days": [
     {
@@ -88,6 +91,15 @@
         "product-of-array-except-self"
       ],
       "tests_passed": 15
+    },
+    {
+      "date": "2026-12-14",
+      "problems": [
+        "longest-substring-without-repeating-characters",
+        "container-with-most-water",
+        "two-sum-ii-input-array-is-sorted"
+      ],
+      "tests_passed": 16
     }
   ]
 }
