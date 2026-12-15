@@ -1,0 +1,82 @@
+{
+  "problem_id": "house-robber",
+  "title": "House Robber",
+  "url": "https://leetcode.com/problems/house-robber/",
+  "difficulty": "Medium",
+  "algorithm": "Dynamic Programming (O(1) space)",
+  "time_complexity": "O(n) because we iterate once over the list",
+  "space_complexity": "O(1) auxiliary space since only two integers are stored",
+  "attempts": 1,
+  "tests_passed": 5,
+  "folder": "01-house-robber",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          2,
+          3,
+          1
+        ]
+      ],
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          2,
+          7,
+          9,
+          3,
+          1
+        ]
+      ],
+      "expected": 12,
+      "actual": 12,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        []
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          5
+        ]
+      ],
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    }
+  ]
+}

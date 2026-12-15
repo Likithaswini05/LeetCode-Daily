@@ -1,0 +1,92 @@
+{
+  "problem_id": "coin-change",
+  "title": "Coin Change",
+  "url": "https://leetcode.com/problems/coin-change/",
+  "difficulty": "Medium",
+  "algorithm": "Dynamic Programming (Bottom\u2011Up)",
+  "time_complexity": "O(amount * n) where n is number of coin types, because we iterate over each amount and for each amount scan all coins.",
+  "space_complexity": "O(amount) for the dp table storing one integer per amount.",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "02-coin-change",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          2,
+          5
+        ],
+        11
+      ],
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          2
+        ],
+        3
+      ],
+      "expected": -1,
+      "actual": -1,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "official_example",
+      "input": [
+        [
+          1
+        ],
+        0
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [],
+        0
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [],
+        5
+      ],
+      "expected": -1,
+      "actual": -1,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1,
+          3,
+          4
+        ],
+        6
+      ],
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    }
+  ]
+}

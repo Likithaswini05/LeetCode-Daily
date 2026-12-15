@@ -1,0 +1,95 @@
+{
+  "problem_id": "jump-game",
+  "title": "Jump Game",
+  "url": "https://leetcode.com/problems/jump-game/",
+  "difficulty": "Medium",
+  "algorithm": "Greedy (Maximum Reach)",
+  "time_complexity": "O(n) because we visit each element at most once",
+  "space_complexity": "O(1) only a few integer variables are used",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "03-jump-game",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          2,
+          3,
+          1,
+          1,
+          4
+        ]
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          3,
+          2,
+          1,
+          0,
+          4
+        ]
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        []
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          0
+        ]
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "next_index": 24,
-  "total_solved": 24,
-  "last_run_date": "2026-12-14",
+  "next_index": 27,
+  "total_solved": 27,
+  "last_run_date": "2026-12-15",
   "solved_ids": [
     "two-sum",
     "valid-parentheses",
@@ -26,7 +26,10 @@
     "product-of-array-except-self",
     "longest-substring-without-repeating-characters",
     "container-with-most-water",
-    "two-sum-ii-input-array-is-sorted"
+    "two-sum-ii-input-array-is-sorted",
+    "house-robber",
+    "coin-change",
+    "jump-game"
   ],
   "days": [
     {
@@ -100,6 +103,15 @@
         "two-sum-ii-input-array-is-sorted"
       ],
       "tests_passed": 16
+    },
+    {
+      "date": "2026-12-15",
+      "problems": [
+        "house-robber",
+        "coin-change",
+        "jump-game"
+      ],
+      "tests_passed": 17
     }
   ]
 }
