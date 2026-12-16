@@ -1,0 +1,152 @@
+{
+  "problem_id": "rotate-array",
+  "title": "Rotate Array",
+  "url": "https://leetcode.com/problems/rotate-array/",
+  "difficulty": "Medium",
+  "algorithm": "Reversal",
+  "time_complexity": "O(n) because each element is moved a constant number of times.",
+  "space_complexity": "O(1) extra space since we only use a few variables and modify the list in place.",
+  "attempts": 1,
+  "tests_passed": 6,
+  "folder": "02-rotate-array",
+  "test_results": [
+    {
+      "case": 1,
+      "source": "official_example",
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        3
+      ],
+      "expected": [
+        5,
+        6,
+        7,
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        5,
+        6,
+        7,
+        1,
+        2,
+        3,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "source": "official_example",
+      "input": [
+        [
+          -1,
+          -100,
+          3,
+          99
+        ],
+        2
+      ],
+      "expected": [
+        3,
+        99,
+        -1,
+        -100
+      ],
+      "actual": [
+        3,
+        99,
+        -1,
+        -100
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "source": "ai_edge_case",
+      "input": [
+        [],
+        5
+      ],
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1
+        ],
+        10
+      ],
+      "expected": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1,
+          2,
+          3
+        ],
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": 6,
+      "source": "ai_edge_case",
+      "input": [
+        [
+          1,
+          1,
+          2,
+          2
+        ],
+        2
+      ],
+      "expected": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "actual": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "passed": true
+    }
+  ]
+}

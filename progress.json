@@ -1,7 +1,7 @@
 {
-  "next_index": 27,
-  "total_solved": 27,
-  "last_run_date": "2026-12-15",
+  "next_index": 0,
+  "total_solved": 30,
+  "last_run_date": "2026-12-16",
   "solved_ids": [
     "two-sum",
     "valid-parentheses",
@@ -29,7 +29,10 @@
     "two-sum-ii-input-array-is-sorted",
     "house-robber",
     "coin-change",
-    "jump-game"
+    "jump-game",
+    "merge-intervals",
+    "rotate-array",
+    "find-minimum-in-rotated-sorted-array"
   ],
   "days": [
     {
@@ -112,6 +115,15 @@
         "jump-game"
       ],
       "tests_passed": 17
+    },
+    {
+      "date": "2026-12-16",
+      "problems": [
+        "merge-intervals",
+        "rotate-array",
+        "find-minimum-in-rotated-sorted-array"
+      ],
+      "tests_passed": 18
     }
   ]
 }
